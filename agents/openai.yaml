@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenClaw Z-Image Local"
+  short_description: "Deploy Z-Image locally and connect OpenClaw image generation."
+  default_prompt: "Use $openclaw-zimage-local to deploy Tongyi-MAI/Z-Image locally and configure OpenClaw image generation."
